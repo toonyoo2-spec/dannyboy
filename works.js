@@ -71,3 +71,30 @@ const CATS = [
     { file: "hrm", title: "인적자원관리(HRM) 평가기준", client: "한국직업능력개발원", type: "강의 영상" },
   ] },
 ];
+
+/* ───────── 주요 작업: 첫 화면에 놓는 순서와 자리 ─────────
+   k     작품 키           at   12칸 중 [시작 칸, 차지할 칸], "full" 이면 화면 끝까지
+   r     이미지 비율       n    stills 장면 번호, loop: true 면 loops 폴더의 움직이는 컷
+   m     휴대폰에서 차지할 칸
+   up    세로 정렬을 위로  pos  이미지에서 보여줄 위치 */
+const SELECTED = [
+  { k: "ayunche0628", at: [1, 8], loop: true },
+  { k: "tt7268260324149693697", at: [10, 3], r: "9 / 16", n: 9, half: true },
+  { k: "gGfBNpVSTDI", at: [1, 4], r: "4 / 5", n: 5, pos: "42% 50%", half: true },
+  { k: "kcon-jp", at: [6, 7], n: 0 },
+  { k: "ssg", at: "full", r: "2 / 1", loop: true },
+  { k: "browndust-reality", at: [2, 6], loop: true },
+  { k: "7NeQxCyTMYg", at: [10, 3], r: "4 / 5", n: 13, half: true, m: "5 / -1" },
+  { k: "jD2AqewY1Lw", at: [1, 7], n: 8 },
+  { k: "rD8FjsNNnWQ", at: [9, 4], r: "1 / 1", n: 11, pos: "38% 50%", up: true },
+  { k: "TOUbi-V1uI0", at: [1, 3], r: "8 / 9", n: 0, half: true },
+  { k: "bkFDHK81Q2M", at: [4, 3], r: "8 / 9", n: 0, half: true },
+  { k: "LWBHhgvi49M", at: [7, 3], r: "8 / 9", n: 0, half: true },
+  { k: "7aAnTv7407Q", at: [10, 3], r: "8 / 9", n: 0, half: true },
+  { k: "posco-childcare", at: [3, 10], r: "2.388", loop: true },
+  { k: "BLo-YtyiQT0", at: [1, 4], r: "4 / 5", n: 12, pos: "46% 50%", half: true, m: "1 / span 8" },
+  { k: "copyright", at: [6, 7], loop: true },
+  { k: "shushu-film", at: [1, 7], loop: true },
+  { k: "kz80mnc9Yk0", at: [10, 3], r: "4 / 5", n: 4, pos: "50% 50%", half: true, m: "5 / -1" },
+  { k: "befe-tactics", at: "full", r: "2 / 1", loop: true },
+];
