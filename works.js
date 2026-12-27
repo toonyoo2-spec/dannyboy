@@ -21,7 +21,7 @@ const CATS = [
     { file: "befe-lullaby", title: "베페 베이비페어, 싱크대 물소리는 자장가", client: "베페", type: "행사 광고" },
     { file: "shushu-film", title: "슈슈앤쎄씨 브랜드 필름", client: "슈슈앤쎄씨", type: "브랜드 필름" },
   ] },
-  { key: "corporate", name: "기업, 기관 홍보", works: [
+  { key: "corporate", name: "기업 홍보", short: "기업", works: [
     { file: "posco-colleague", title: "POSCO IMP, 동료 편", client: "POSCO", type: "캠페인", note: "대표라서 어려웠던 순간" },
     { file: "posco-childcare", title: "POSCO IMP, 보육 편", client: "POSCO", type: "캠페인", note: "사업화가 어려웠던 순간" },
     { file: "posco-invest", title: "POSCO IMP, 투자 편", client: "POSCO", type: "캠페인", note: "자금이 부족했던 순간" },
@@ -30,7 +30,7 @@ const CATS = [
     { yt: "DtHIuC2SECs", title: "TYM 트랙터 K75E", client: "TYM", type: "제품 소개", role: ALL },
     { yt: "CiGAVhVSCAo", title: "TYM 플래그십 트랙터 T130", client: "TYM", type: "제품 소개", role: ALL },
   ] },
-  { key: "fashion", name: "행사, 패션", works: [
+  { key: "fashion", name: "행사와 패션", short: "행사", works: [
     { key: "kcon-jp", lock: true, title: "KCON JAPAN 리캡", client: "KCON", type: "행사 리캡", note: "2025, 2026년 재팬과 LA를 모두 진행했고, 데일리, 먼슬리, 이얼리 리캡을 제작했습니다." },
     { key: "kcon-la", lock: true, title: "KCON LA 리캡", client: "KCON", type: "행사 리캡", note: "2025, 2026년 재팬과 LA를 모두 진행했고, 데일리, 먼슬리, 이얼리 리캡을 제작했습니다." },
     { yt: "gGfBNpVSTDI", title: "디어달리아 23SS 유럽 패션위크", client: "디어달리아", type: "패션 필름", role: ALL },
@@ -63,7 +63,7 @@ const CATS = [
     { yt: "M5wLbuGZ3O0", title: "오! 혜리데이 4화, 혜리의 '에너제틱' 커버", client: "혜리", type: "본편", role: ALL },
     { yt: "VEr5LwCV4Ls", title: "오! 혜리데이 5화, 엄마와 함께 저녁 장보기", client: "혜리", type: "본편", role: ALL },
   ] },
-  { key: "education", name: "교육 콘텐츠", works: [
+  { key: "education", name: "교육", short: "교육", works: [
     { yt: "87saoPoC4IU", title: "원더월 미닛 프로듀싱 클래스 예고편", client: "원더월", type: "온라인 클래스", role: ALL, note: "미닛, 호미들, 슈퍼비 클래스의 예고편과 12~15강 본편 전체를 편집했습니다." },
     { yt: "cG7Yq0nQr_o", title: "OLED 전문가, 벤더블 OLED를 말하다", client: "LG디스플레이", type: "사내 교육", role: ALL },
     { yt: "NGsAhmQ7Mxo", title: "OLED 전문가, 투명 OLED를 말하다", client: "LG디스플레이", type: "사내 교육", role: ALL },
